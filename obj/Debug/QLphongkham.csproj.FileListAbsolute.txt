@@ -1,0 +1,121 @@
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.csproj.AssemblyReference.cache
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.exe.config
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.Properties.Resources.resources
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.baocaodoanhthu.resources
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.chitiettoathuoc.resources
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.hoadon.resources
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.laptoathuoc.resources
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.phieukham.resources
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.thongtinbenhnhan.resources
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.thuoc.resources
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.qlpk.resources
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.csproj.GenerateResource.cache
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.csproj.CoreCompileInputs.cache
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\bin\Debug\QLphongkham.exe.config
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\bin\Debug\QLphongkham.exe
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\bin\Debug\QLphongkham.pdb
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.exe
+D:\Downloads\New folder\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.pdb
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\QLphongkham.exe.config
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\QLphongkham.exe
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\QLphongkham.pdb
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\Google.Protobuf.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\MySql.Data.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Buffers.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.IO.Pipelines.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Memory.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\ZstdSharp.dll
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\Google.Protobuf.pdb
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\Google.Protobuf.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\MySql.Data.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Buffers.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.IO.Pipelines.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Memory.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.csproj.AssemblyReference.cache
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.Properties.Resources.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.baocaodoanhthu.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.chitiettoathuoc.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.hoadon.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.laptoathuoc.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.phieukham.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.thongtinbenhnhan.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.view.thuoc.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.qlpk.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.csproj.GenerateResource.cache
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.csproj.CoreCompileInputs.cache
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongk.0975713F.Up2Date
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.exe
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.pdb
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.exe.config
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.View.LoginForm.resources
+C:\Users\ADMINS\OneDrive\Desktop\Project_4305-master\Project_4305-master\obj\Debug\QLphongkham.View.tonkho.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\QLphongkham.exe.config
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\QLphongkham.exe
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\QLphongkham.pdb
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\Google.Protobuf.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\MySql.Data.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Buffers.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.IO.Pipelines.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Memory.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\ZstdSharp.dll
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\Google.Protobuf.pdb
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\Google.Protobuf.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\MySql.Data.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Buffers.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.IO.Pipelines.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Memory.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.csproj.AssemblyReference.cache
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.exe.config
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.Properties.Resources.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.view.baocaodoanhthu.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.view.chitiettoathuoc.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.view.hoadon.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.view.laptoathuoc.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.View.LoginForm.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.view.phieukham.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.view.thongtinbenhnhan.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.view.thuoc.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.view.tonkho.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.qlpk.resources
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.csproj.GenerateResource.cache
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.csproj.CoreCompileInputs.cache
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongk.0975713F.Up2Date
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.exe
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.pdb
+C:\Users\ADMINS\OneDrive\Desktop\Quản Lý Phòng Khám\Quản Lý Phòng Khám\obj\Debug\QLphongkham.View.bacsi.resources
